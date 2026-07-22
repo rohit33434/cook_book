@@ -13,4 +13,3 @@ A simple static cookbook project containing:
 ## Usage
 
 Open `book.html` in a browser to view the project.
-rohit vuppu
