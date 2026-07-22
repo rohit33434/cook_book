@@ -1,0 +1,277 @@
+/* =========================================================
+   Cook Book — stylesheet
+   Palette: charcoal kitchen chalkboard + warm cream cards
+   Type: Fraunces (display, cookbook-serif) + Karla (body)
+   Signature: recipe "index card" styling with a torn-corner tab
+   ========================================================= */
+
+   @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Karla:wght@400;500;700&display=swap');
+
+   :root {
+     --charcoal:   #2b241f;
+     --charcoal-2: #3a322b;
+     --cream:      #fbf5ea;
+     --mustard:    #d9a441;
+     --rust:       #b5502e;
+     --sage:       #7c8b6f;
+     --line:       #e4d9c4;
+   }
+   
+   * { box-sizing: border-box; }
+   
+   body {
+     margin: 0;
+     background: var(--charcoal);
+     color: var(--charcoal-2);
+     font-family: 'Karla', sans-serif;
+     line-height: 1.6;
+     padding: 0 0 3rem;
+   }
+   
+   h1, h2 {
+     font-family: 'Fraunces', serif;
+     color: var(--cream);
+     letter-spacing: 0.01em;
+   }
+   
+   h1 {
+     text-align: center;
+     font-size: 2.6rem;
+     font-weight: 700;
+     padding: 1.6rem 0 0.4rem;
+     margin: 0;
+   }
+   
+   hr {
+     border: none;
+     border-top: 1px dashed var(--mustard);
+     max-width: 700px;
+     margin: 1rem auto;
+   }
+   
+   /* ---------- Nav ---------- */
+   body > a {
+     color: var(--cream);
+     text-decoration: none;
+     font-weight: 700;
+     font-size: 0.95rem;
+     text-transform: uppercase;
+     letter-spacing: 0.08em;
+     padding-bottom: 3px;
+     border-bottom: 2px solid transparent;
+     transition: border-color 0.2s ease, color 0.2s ease;
+   }
+   
+   body > a:hover {
+     color: var(--mustard);
+     border-bottom-color: var(--mustard);
+   }
+   
+   /* the row of nav links + separators sits centered */
+   body {
+     text-align: center;
+   }
+   
+   body > a { display: inline-block; margin: 0 0.6rem; }
+   
+   /* ---------- Content wrapper feel ---------- */
+   h2 {
+     font-size: 1.5rem;
+     margin: 2rem auto 0.8rem;
+   }
+   
+   p {
+     max-width: 640px;
+     margin: 0 auto 1rem;
+     color: var(--cream);
+     text-align: left;
+     padding: 0 1rem;
+   }
+   
+   /* ---------- Featured Recipes table -> recipe cards ---------- */
+   table {
+     border-collapse: separate;
+     border-spacing: 1.25rem;
+     margin: 1rem auto;
+     background: transparent;
+     border: none !important;
+   }
+   
+   table tr:first-child { display: none; } /* hide raw <th> header row, cards speak for themselves */
+   
+   table tr {
+     display: inline-block;
+     vertical-align: top;
+     width: 220px;
+     background: var(--cream);
+     border-radius: 4px;
+     position: relative;
+     padding: 0.75rem 0.9rem 1rem;
+     box-shadow: 0 6px 14px rgba(0,0,0,0.28);
+   }
+   
+   /* signature: torn recipe-card tab */
+   table tr::before {
+     content: "";
+     position: absolute;
+     top: -10px;
+     left: 16px;
+     width: 34px;
+     height: 18px;
+     background: var(--rust);
+     border-radius: 2px 2px 0 0;
+   }
+   
+   table td {
+     display: block;
+     border: none !important;
+     padding: 0.15rem 0 !important;
+     text-align: left;
+   }
+   
+   table td:first-child {
+     font-family: 'Fraunces', serif;
+     font-weight: 700;
+     font-size: 1.15rem;
+     color: var(--rust);
+     margin-bottom: 0.4rem;
+   }
+   
+   table td img {
+     width: 100%;
+     height: 140px;
+     object-fit: cover;
+     border-radius: 3px;
+     margin-bottom: 0.5rem;
+   }
+   
+   table td:last-child {
+     font-size: 0.92rem;
+     color: var(--charcoal-2);
+   }
+   
+   /* ---------- Categories list ---------- */
+   ul {
+     list-style: none;
+     padding: 0;
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     gap: 0.6rem;
+     max-width: 600px;
+     margin: 0.5rem auto 1.5rem;
+   }
+   
+   ul li {
+     background: var(--sage);
+     color: var(--cream);
+     font-size: 0.85rem;
+     font-weight: 700;
+     text-transform: uppercase;
+     letter-spacing: 0.05em;
+     padding: 0.45rem 1rem;
+     border-radius: 999px;
+   }
+   
+   /* ---------- Footer copyright ---------- */
+   body > p:last-of-type {
+     color: var(--line);
+     font-size: 0.8rem;
+     text-align: center;
+     padding: 0;
+   }
+   
+   /* =========================================================
+      Login page
+      ========================================================= */
+   form {
+     max-width: 340px;
+     margin: 1.5rem auto 0.5rem;
+     background: var(--cream);
+     border-radius: 6px;
+     padding: 1.8rem 1.6rem 1.5rem;
+     text-align: left;
+     box-shadow: 0 10px 24px rgba(0,0,0,0.32);
+     position: relative;
+   }
+   
+   form::before {
+     content: "";
+     position: absolute;
+     top: -10px;
+     left: 24px;
+     width: 40px;
+     height: 18px;
+     background: var(--mustard);
+     border-radius: 2px 2px 0 0;
+   }
+   
+   form label {
+     font-weight: 700;
+     font-size: 0.85rem;
+     text-transform: uppercase;
+     letter-spacing: 0.05em;
+     color: var(--rust);
+   }
+   
+   form input[type="email"],
+   form input[type="password"] {
+     width: 100%;
+     padding: 0.55rem 0.7rem;
+     margin-top: 0.35rem;
+     border: 1px solid var(--line);
+     border-radius: 4px;
+     font-family: 'Karla', sans-serif;
+     font-size: 0.95rem;
+     background: #fff;
+   }
+   
+   form input[type="email"]:focus,
+   form input[type="password"]:focus {
+     outline: 2px solid var(--sage);
+     outline-offset: 1px;
+   }
+   
+   form input[type="submit"],
+   form input[type="reset"] {
+     border: none;
+     border-radius: 999px;
+     padding: 0.6rem 1.4rem;
+     font-weight: 700;
+     text-transform: uppercase;
+     font-size: 0.8rem;
+     letter-spacing: 0.05em;
+     cursor: pointer;
+     transition: transform 0.15s ease, opacity 0.15s ease;
+   }
+   
+   form input[type="submit"] {
+     background: var(--rust);
+     color: var(--cream);
+   }
+   
+   form input[type="reset"] {
+     background: transparent;
+     color: var(--charcoal-2);
+     border: 1px solid var(--line);
+   }
+   
+   form input[type="submit"]:hover,
+   form input[type="reset"]:hover {
+     transform: translateY(-1px);
+     opacity: 0.9;
+   }
+   
+   /* register link */
+   body > a[href="#"] {
+     display: inline-block;
+     color: var(--mustard);
+     border-bottom: 2px solid var(--mustard);
+     margin-top: 0.2rem;
+   }
+   
+   /* ---------- Mobile ---------- */
+   @media (max-width: 480px) {
+     table tr { width: 90%; margin: 0 auto; }
+     form { width: 88%; }
+   }
