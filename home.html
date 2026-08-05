@@ -15,7 +15,7 @@
     <a href="home.html">Home</a> |
     <a href="#">Recipes</a> |
     <a href="#">Categories</a> |
-    <a href="#">Contact</a> |
+    <a href="vaseem_akram:9381869273">Contact</a> |
     <a href="login.html">Logout</a>
 
     <hr>
@@ -35,15 +35,16 @@
             <th>Recipe</th>
             <th>Image</th>
             <th>Description</th>
+            <th>view</th>
         </tr>
 
         <tr>
             <td>Pizza</td>
             <td>
                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmRMM9Xlu6V1paEldgle9o-DKklHppUUo_c2IdB4tS5Q&s=10"
-                     alt="Pizza" height="200px" width="200px">
-            </td>
-            <td>Delicious cheese pizza with fresh vegetables.</td>
+                     alt="Pizza" height="200px" width="200px"></td>
+                     <td>Delicious homemade pizza with fresh ingredients.</td>
+            <td><button data-recipe="pizza">View Recipe</button></td>
         </tr>
 
         <tr>
@@ -53,6 +54,7 @@
                      alt="Pasta" height="200px" width="200px">
             </td>
             <td>Creamy white sauce pasta with herbs.</td>
+            <td><button data-recipe="whiteSaucePasta">View Recipe</button></td>
         </tr>
 
         <tr>
@@ -62,9 +64,11 @@
                      alt="Cake" height="200px" width="200px">
             </td>
             <td>Soft and tasty chocolate cake.</td>
+            <td><button data-recipe="chocolateCake">View Recipe</button></td>            
         </tr>
 
     </table>
+    <div id="recipe-details"></div> 
 
     <br>
 
@@ -79,6 +83,7 @@
     </ul>
 
     <hr>
+    <script type="module" src="main.js"></script>
 
 </body>
 </html>
